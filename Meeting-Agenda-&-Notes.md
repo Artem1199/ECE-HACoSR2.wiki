@@ -20,6 +20,25 @@
   * etc.
 
 
-**Notes**
+# **Notes**
 
+* Talked about priorities, sounds like right now we want to focus on getting PDS and Project schedule completed, with research happening as well.
+
+**Capstone Stuff**
+* PDS - Andrew
+  * Reach out to Faust for detail level
+* Project Schedule Prelim - Artem
+
+**General Project Areas**
+* Controls - Ignacio
+* Rust - Artem
+* Verification - Andrew
+  * Do we need physical robot to do verification?
+* New robot - Yuqi
+* Read last year's report - Everyone except Ignacio
+
+**Questions**
+* Is building the second robot a stretch goal?
+* What is the status of the PID control in otis? Does it need to be converted to Rust? What is the Rust PID controller library mentioned in the report?
+* Is there a MATLAB model? Whats the status?
 ***
