@@ -2,12 +2,16 @@
 **Agenda**
 ### What has everyone done this past week?
 ### What still have to be completed?
+
+
 * PDS Notes
   * What has been done, and how much is left to do?
+  * What help is needed with this task?
 * Project Schedule notes
   * What has been done, and how much is left to do?
+  * What help is needed with this task?
 
-Questions:
+### Questions:
 * Do we want to send a copy of the early PDS to Galois?
 * Current issue: C + Rust (PID controller code) working on a robot:
   * How much time should this take?
