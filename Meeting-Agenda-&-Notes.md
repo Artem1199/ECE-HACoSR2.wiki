@@ -1,6 +1,23 @@
+**Date: 01/13/2020**
+**Agenda**
+### What has everyone done this past week?
+### What still have to be completed?
+* PDS Notes
+  * What has been done, and how much is left to do?
+* Project Schedule notes
+  * What has been done, and how much is left to do?
+
+Questions:
+* Do we want to send a copy of the early PDS to Galois?
+* Current issue: C + Rust (PID controller code) working on a robot:
+  * How much time should this take?
+  * How many people to allocate to this task?
+  * Does anyone want to branch off and focus on something else during this time?
+* Dress code for presentation?
+## Reminders: 28 January, PDS meeting at 10:30am
+
 
 ***
-
 **Date: 01/07/2020**
 
 **Agenda**
