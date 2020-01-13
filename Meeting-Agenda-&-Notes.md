@@ -19,6 +19,10 @@
   * How many people to allocate to this task?
   * Does anyone want to branch off and focus on something else during this time?
 * Dress code for presentation?
+
+### Issues:
+* Bluetooth module on MKR 1010 is different from bluetooth module on previous project
+  * Bluetooth code will likely need a rewrite before compile.
 ## Reminders: 28 January, PDS meeting at 10:30am
 
 
