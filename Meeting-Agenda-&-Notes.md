@@ -7,6 +7,7 @@
 * PDS Notes
   * What has been done, and how much is left to do?
   * What help is needed with this task?
+  * Where can we view a copy of the completed work?
 * Project Schedule notes
   * What has been done, and how much is left to do?
   * What help is needed with this task?
