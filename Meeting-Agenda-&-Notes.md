@@ -1,28 +1,61 @@
 **Date: 01/13/2020**
 **Agenda**
 ### What has everyone done this past week?
+* Artem
+  * Working through Rust book - halfway through
+  * Embedded Rust book is next
+  * Looked at current code, discovered bluetooth works but wifi having trouble
+  * Bluetooth module needs to be rewritten for new board
+* Ignacio
+  * Did some modeling work/investigation
+  * Reading book - Advanced Control
+  * Looking at previous team's work
+  * Going to reach out to Ethan/Galois to help with non-linear controller
+* Yuqi
+  * Block diagrams for PDS/reference
+  * Read last report/code
+  * Creating diagram for PID
+* Andrew
+  * Did a little PDS work - realized we each need to do the background for the part of the project we are going to be responsible
+  * Researched formal verification
+  * Practiced Lustre
 ### What still have to be completed?
-
 
 * PDS Notes
   * What has been done, and how much is left to do?
+    * Bare layout, need to have each person fill in their background.
+    * Andrew will take all text in Google Doc and move to Overleaf
   * What help is needed with this task?
+    * Everyone will do their own section
   * Where can we view a copy of the completed work?
+    * It will be located on Overleaf until it's deemed "acceptable" and then will be on the Repo
   * How much (if any) can be taken from last year's PDS?
     * Guessing very little since they focused on the physical aspect (building the robot).
 * Project Schedule notes
   * What has been done, and how much is left to do?
+    * Research has been done, should be added
+    * Most of the schedule to be done, will be easier after PDS is complete
   * What help is needed with this task?
+    * PDS needs to be completed, Artem will put first month-ish of stuff in (get new board working, move PID to Rust, build new robot, etc.)
 
 ### Questions:
 * Do we want to send a copy of the early PDS to Galois?
+  * Yes, will send (hopefully) on the 21st
 * Current issue: C + Rust (PID controller code) working on a robot:
   * How much time should this take?
+    * 1 month?
   * How many people to allocate to this task?
+    * 2-3 
   * Does anyone want to branch off and focus on something else during this time?
-* Code need to be implemented in Lustre?
+    * Ignacio will be doing controller research
 * Dress code for presentation?
+  * No
 
+### Question for Galois:
+* Is non-linear controller feasible?
+* What about sliding mode control?
+* Code need to be implemented in Lustre?
+* Can Ethan come to meeting?
 
 ### Issues:
 * Bluetooth module on MKR 1010 is different from bluetooth module on previous project
