@@ -8,6 +8,8 @@
   * What has been done, and how much is left to do?
   * What help is needed with this task?
   * Where can we view a copy of the completed work?
+  * How much (if any) can be taken from last year's PDS?
+    * Guessing very little since they focused on the physical aspect (building the robot).
 * Project Schedule notes
   * What has been done, and how much is left to do?
   * What help is needed with this task?
@@ -18,11 +20,14 @@
   * How much time should this take?
   * How many people to allocate to this task?
   * Does anyone want to branch off and focus on something else during this time?
+* Code need to be implemented in Lustre?
 * Dress code for presentation?
+
 
 ### Issues:
 * Bluetooth module on MKR 1010 is different from bluetooth module on previous project
   * Bluetooth code will likely need a rewrite before compile.
+* Need to do a lot of research to get up to point of understanding formal verification.
 ## Reminders: 28 January, PDS meeting at 10:30am
 
 
