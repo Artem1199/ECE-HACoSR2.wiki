@@ -1,3 +1,46 @@
+----
+***
+
+### Date: 02/04/2020
+**Agenda**
+* Presentation
+  * Who wants to take the lead?
+    * Andrew will take lead
+    * We will practice Friday at 11:40 - IEEE Lounge
+### What has everyone done this past week?
+* Everyone met with Galois
+* Artem
+  * Project Schedule
+* Ignacio
+  * PDS revision & Project Schedule
+  * Gave PDS to Tymerski - he said as long as sponsors are happy than he is happy
+* Yuqi
+  * Trying to get new robot stuff
+* Andrew
+  * PDS revision & reading Formal Verification book
+### What will everyone do this upcoming week?
+* Artem
+  * Complete project schedule
+  * Track down robot
+  * Investigate bluetooth code
+  * Type up Galois minutes from 01/28/2020
+* Ignacio
+  * Complete project schedule
+  * Controls research - this will be ongoing
+* Yuqi
+  * Track down robot
+  * Look into building new robot
+* Andrew
+  * Expand intro to PDS for more background
+  * Complete project schedule
+  * Take the lead on the presentation
+### Any blocks?
+* Artem
+* Ignacio
+* Yuqi
+  * Waiting on Ethan for robot location - will message on Discord
+* Andrew
+---
 **Date: 01/13/2020**
 **Agenda**
 ### What has everyone done this past week?
@@ -64,7 +107,7 @@
 ## Reminders: 28 January, PDS meeting at 10:30am
 
 
-***
+---
 **Date: 01/07/2020**
 
 **Agenda**
