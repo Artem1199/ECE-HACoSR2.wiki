@@ -2,6 +2,7 @@
 **Agenda**
 ### New Business
 * Lets get to work!
+* We will meet on Fridays and Tuesdays around 10:30-11:00am
 ### What has everyone done this past week?
 * Artem
   * Presentation
