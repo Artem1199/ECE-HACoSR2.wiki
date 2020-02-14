@@ -1,3 +1,44 @@
+### Date: 02/14/2020
+**Agenda**
+### New Business
+* Lets get to work!
+### What has everyone done this past week?
+* Artem
+  * Presentation
+  * Project Schedule done
+  * Typed up minutes
+* Ignacio
+  * Presentation
+  * Project Schedule done
+  * Researching sliding mode controller - good progress, has been done before so definitely doable
+  * Provide State Space resources
+* Yuqi
+  * Presentation
+* Andrew
+  * Presentation
+  * Expanded PDS
+  * Read formal verification book
+### What will everyone do this upcoming week?
+* Artem
+  * Create plan to port code to MKR1010
+  * Start porting code to MKR1010
+* Ignacio
+  * Work on defining a "nominal" model for the robot (Ethan may help)
+  * Sliding mode controller research
+* Yuqi
+  * Get robot from Ethan
+  * Look at improvements/plan how to test new components for model
+* Andrew
+  * Reach out to Tom Schubert re: Verification
+  * Continue reading formal verification
+  * Research state space representations
+### Any blocks?
+* Artem
+* Ignacio
+* Yuqi
+  * Need robot/parts
+* Andrew
+---
 ----
 ***
 
