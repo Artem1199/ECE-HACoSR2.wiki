@@ -1,3 +1,47 @@
+### Date: 02/21/2020
+**Agenda**
+### New Business
+* Nothing
+### What has everyone done this past week?
+* Artem
+  * Fixed PWM
+  * Commented out BT 
+  * Compiled PID library in Rust
+  * Replaced ESP32 board with MKR1010 board on Robot
+  * Ran PID Rust Library on Robot & confirmed that it works
+* Ignacio
+  * Confirmed with Ethan that nominal model is good to go
+  * Researching runtime verification
+  * Researching different types of controllers (fuzzy logic?)
+* Yuqi
+  * Test plan creation
+* Andrew
+  * Got kind2 working
+  * Emailed Tom Schubert
+  * Read formal verification book
+### What will everyone do this upcoming week?
+* Artem
+  * Webserver implementation research and development
+  * Document first issue completion
+  * Possibly fix wobble (not first or second priority)
+* Ignacio
+  * Choose controller
+  * Implement in Simulink
+* Yuqi
+  * Continue test plan creation
+* Andrew
+  * Implement Arduino PID in Lustre 
+  * Compare Kind2 output to Artem's Rust PID
+  * Find out what Kind2 generates for Rust - equation?
+### Any blocks?
+* Artem
+  * Resolder wiring - will check with Galois if needed
+* Ignacio
+* Yuqi
+* Andrew
+---
+----
+***
 ### Date: 02/14/2020
 **Agenda**
 ### New Business
