@@ -1,3 +1,49 @@
+### Date: 02/29/2020
+**Agenda**
+### New Business
+* Going to focus on building an updated robot as that will allow us to test new controller/finish first issue/have a tangible piece of evidence that we did something
+* Meet in person? After we get parts
+### What has everyone done this past week?
+* Artem
+  * Webserver
+  * Troubleshooting hardware (IMU specifically)
+  * Trying to get it to be high assurance
+* Ignacio
+  * Fuzzy logic PD controller for balancing
+  * More research into designing a better fuzzy logic controller
+  * Hoping to implement an adaptive fuzzy logic controller and researching that
+* Yuqi
+  * BOM for new robot
+  * Rough test plan creation
+* Andrew
+  * Kind 2 testing
+  * Reading about Lustre
+### What will everyone do this upcoming week?
+* Artem
+  * Continue work on webserver/getting data out of robot
+  * Help with new robot
+* Ignacio
+  * Continue fuzzy logic controller research/refinement
+  * Book contains adaptive controller information/sliding mode/neural network, so will look into that
+  * Help with new robot
+* Yuqi
+  * Continue test plan creation
+  * Build robot
+  * Upload BOM
+* Andrew
+  * Implement Arduino PID in Lustre 
+  * Email about grading
+  * Email about new robot parts
+### Any blocks?
+* Artem
+  * Processor might be too slow? 0.5 speed of the previous processor
+  * Need battery charger
+* Ignacio
+* Yuqi
+  * Measurement of RPM
+* Andrew
+---
+----
 ### Date: 02/21/2020
 **Agenda**
 ### New Business
