@@ -1,3 +1,37 @@
+### Date: 03/07/2020
+**Agenda**
+### New Business
+* Dead week slowdown
+### What has everyone done this past week?
+* Artem
+  * Webserver implementation
+    * TCP in Rust
+    * Reliability achieved - hours of consistent testing 
+* Ignacio
+  * Controller testing
+  * Fuzzy logic & other controller tweaking
+  * Fuzzy logic is working well
+* Yuqi
+* Andrew
+  * Emails out to Ethan & Tymerski
+  * Reading Lustre Manual
+  * Still working on implementing Lustre code for Arduino PID
+### What will everyone do this upcoming week?
+* Everyone bogged down with finals
+* Artem
+* Ignacio
+  * Research Simulink to Lustre
+* Yuqi
+* Andrew
+  * Get parts for robot
+### Any blocks?
+* Artem
+* Ignacio
+* Yuqi
+* Andrew
+  * Waiting for parts
+---
+----
 ### Date: 02/29/2020
 **Agenda**
 ### New Business
