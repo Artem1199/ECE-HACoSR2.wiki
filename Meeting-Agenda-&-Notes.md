@@ -1,3 +1,45 @@
+### Date: 03/14/2020
+**Agenda**
+### New Business
+* Can we even build new robot?
+  * Checking in with Ethan and Faust about getting parts
+* Feeling like we are running out of time
+  * We will look at how many actual days left
+* Yuqi not attending meetings
+* Virus has suspended classes/in-person meeting
+* Unclear if we will be able to get parts
+### What has everyone done this past week?
+* Artem
+  * Webserver for data logging implementation completed
+  * Generated Rust from plant example 
+* Ignacio
+  * Bogged down with finals
+* Yuqi
+* Andrew
+  * Bogged down with finals
+### What will everyone do this upcoming weeks?
+* Everyone bogged down with finals
+* Artem
+  * Kind 2 support/research
+* Ignacio
+  * Lock down Fuzzy logic - with psuedocode
+  * Matlab code ready to translate to embedded
+* Yuqi
+* Andrew
+  * Email Faust/Ethan
+  * Lustre 
+  * Characterize parts before building
+  * Try to build robot, pending parts
+### Any blocks?
+* Artem
+  * Finals not over
+* Ignacio
+  * Finals not over
+* Yuqi
+* Andrew
+  * Waiting for parts still
+---
+----
 ### Date: 03/07/2020
 **Agenda**
 ### New Business
