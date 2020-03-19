@@ -1,3 +1,34 @@
+### Date: 03/19/2020
+**Agenda**
+### New Business
+* Andrew's kid's daycare is closed, amount of time to work on Capstone is reduced
+* Yuqi is still healing from stomach
+* Went over remaining tasks and what is remaining
+  * Good amount done but quite a bit left
+* Going to try to build robot by March 29th
+* Potentially build robot on Wed - 25th
+### What has everyone done this past week?
+* Artem
+  * Lustre work
+* Ignacio
+  * Fuzzy logic, but also just wrapping up finals/papers
+* Yuqi
+  * Test plan/health recovery
+* Andrew
+  * Stalled with childcare
+### What will everyone do this upcoming weeks?
+* Artem
+  * Compile Rust from Lustre of PID
+* Ignacio
+  * Simulink to Lustre
+* Yuqi
+  * Finalize test plan
+* Andrew
+  * Pick up parts and characterize
+### Any blocks?
+* Coronavirus
+---
+----
 ### Date: 03/14/2020
 **Agenda**
 ### New Business
