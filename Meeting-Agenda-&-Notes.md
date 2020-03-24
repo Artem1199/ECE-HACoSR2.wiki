@@ -1,3 +1,36 @@
+### Date: 03/24/2020
+**Agenda**
+### New Business
+* Special projects room is closed until further notice - means that we can't get parts for new robots
+* We need a charger for the old robot
+* Sending status update 
+### What has everyone done this past week?
+* Artem
+  * Researched Simulink to Lustre conversion
+    * There is a free tool (S2L) but uses Matlab 2013 - possible solution
+  * Trying to write Lustre PID for verification - need more research into Lustre
+* Ignacio
+  * Wrapped up Fuzzy Logic simulation
+* Yuqi
+  * Recovering but feeling better
+* Andrew
+  * Sent some emails
+  * Lack of daycare means almost no time during the day to work
+### What will everyone do this upcoming weeks?
+* Artem
+  * Implementing Lustre PID
+* Ignacio
+  * Looking into practicality of implementing the FL controller - are motors capable of providing necessary torque, etc.
+* Yuqi
+  * Fleshing out test plan - closure of lab means that we will probably only be comparing old robot physical with simulation
+* Andrew
+  * Look into exactly how to specify the properties that we want to check in Kind 2
+### Any blocks?
+* Coronavirus
+* Lab is closed
+
+---
+----
 ### Date: 03/19/2020
 **Agenda**
 ### New Business
