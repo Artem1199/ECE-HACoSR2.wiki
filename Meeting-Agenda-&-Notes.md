@@ -1,3 +1,37 @@
+### Date: 03/31/2020
+**Agenda**
+### New Business
+* Tuesday - mandatory meeting, Friday - depending on tasks
+### What has everyone done this past week?
+* Artem
+  * Sanity break
+* Ignacio
+  * Researched physical limitations of motors
+  * Found constraints - max torque (stall torque - 0.1 NM)
+  * Tested simulation with 70% of max torque, FL controller works okay
+  * Contacted Matt Clark - he has a Lustre implementation of FL controller - possibly able to help us convert ours to his form, waiting to hear back
+* Yuqi
+  * Working on test plan 
+* Andrew
+  * Childcare
+### What will everyone do this upcoming weeks?
+* Artem
+  * PID Lustre
+  * Test Plan review
+* Ignacio
+  * Improve FL controller
+  * Attempt to integrate pitch and yaw controllers
+  * Continue talking with Matt Clark about implementation and Lustre conversion
+  * Test Plan review
+* Yuqi
+  * Test Plan review
+* Andrew
+  * Verification of specific properties in Lustre
+  * Test Plan review
+### Any blocks?
+* Ethan
+---
+----
 ### Date: 03/24/2020
 **Agenda**
 ### New Business
