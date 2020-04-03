@@ -1,3 +1,24 @@
+### Date: 04/03/2020
+### Post Class Check-in Meeting
+**Agenda**
+### New Business
+* New PDS
+  * Remove physical measurement requirements
+  * Figure out details and then schedule with Galois
+    * Try to meet with Galois on Tuesday
+    * Let them know about class requirement for revised PDS
+* Test plan
+  * Focus on old robot
+  * Test IMU to webserver data capture
+    * Is it capturing tilt & yaw correctly?
+    * Is there significant data loss?
+### What is everyone going to do from here?
+* Artem
+* Ignacio
+* Yuqi
+* Andrew
+  * Email Galois
+  * Revised PDS
 ### Date: 03/31/2020
 **Agenda**
 ### New Business
