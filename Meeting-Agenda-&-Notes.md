@@ -1,3 +1,47 @@
+### Date: 04/09/2020
+**Agenda**
+### New Business
+* Do we want to make slides?
+  * No
+  * Just screen share
+* Andrew - discuss PDS
+* Artem & Ignacio - discuss test plan
+### What has everyone done this past week?
+* Artem
+  * Got structs to work in Rust - hooray
+    * Should make translating lib from Lustre generation will be easier
+  * Wrote PID in Lustre
+    * Wanted to get as close as possible to controller in Rust
+  * Worked on test plan
+* Ignacio
+  * Test plan creation/refinement
+  * Simulink working with physical constraints of motors
+* Yuqi
+  * PWM test plan work
+    * Researched how to write a program to test PWM output
+* Andrew
+  * Worked on previous team's PID Lustre script to check properties
+### What is everyone going to do from here?
+* Artem
+  * Test PID libraries to confirm that they are both working the same
+  * Work on testing the two boards
+    * Want to set up next team
+* Ignacio
+  * General simulation refinement
+  * Other classes need to take precedence
+* Yuqi
+  * Email professor Faust to find out what is going on with the hardware
+* Andrew
+  * Check with Ethan to confirm property verification
+  * Check properties on PID from Artem's Lustre
+### Any blocks?
+* Artem
+  * Need's battery charger
+* Ignacio
+  * Lots of stuff due in other classes/midterms
+  * Waiting on Matt Clark for FL stuff
+* Yuqi
+* Andrew
 ### Date: 04/03/2020
 ### Post Class Check-in Meeting
 **Agenda**
