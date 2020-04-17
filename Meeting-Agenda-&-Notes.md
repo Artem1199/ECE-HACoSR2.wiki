@@ -1,3 +1,38 @@
+### Date: 04/17/2020
+**Agenda**
+### New Business
+* Artem will meet with Chris Clark to pick up the parts
+### What has everyone done this past week?
+* Artem
+  * Trying to build Kind 2
+  * Tested boards PWM output to confirm they were equivalent
+    * Boards were basically equivalent, frequencies within 1%, duty cycle within 1%
+  * Found that MKR 1010 was hanging up when trying to do serial data transfer
+    * Means TCP/Webserver data transfer is crucial
+* Ignacio
+  * Bogged down with other classes/midterms/labs
+  * Now free to focus on Matlab model for FL controller that Matt Clark sent
+* Yuqi
+* Andrew
+  * Administration stuff - emails about parts
+### What is everyone going to do from here?
+* Artem
+  * Going to test serial data transfer - send constant to serial data
+  * Trying to build Kind 2 still
+  * Possibly meet with Chris Clark to pickup parts
+* Ignacio
+  * Work out Matlab model that Matt Clark sent for FL controller
+* Yuqi
+* Andrew
+  * Artem Lustre - test properties
+  * Get in touch with Ethan
+### Any blocks?
+* Artem
+* Ignacio
+  * Minor computer issue
+* Yuqi
+* Andrew
+
 ### Date: 04/09/2020
 **Agenda**
 ### New Business
