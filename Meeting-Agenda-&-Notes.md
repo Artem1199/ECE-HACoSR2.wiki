@@ -1,3 +1,38 @@
+### Date: 04/28/2020
+**Agenda**
+### New Business
+* Second robot is built and working with some minor issues
+  * Set point is very sensitive, changes daily
+### What has everyone done this past week?
+* Artem
+  * Picked up parts
+  * Built robot
+  * Got Rust Library PID working
+  * Modified Lustre generated Rust so that it compiles, very close to working with embedded
+* Ignacio
+  * Started looking into FL Matlab code that Matt Clark sent
+* Yuqi
+* Andrew
+  * Administration/emails
+### What is everyone going to do from here?
+* Artem
+  * Continue working on generated Rust
+* Ignacio
+  * Continue looking into the code, Matt Clark is MATLAB FL Controller master
+* Yuqi
+  * Install Kind 2
+  * Look into property checking - help support since Andrew is not able to contribute as much
+  * Begin final report
+* Andrew
+  * Also property checking, just haven't had time to spend on it
+### Any blocks?
+* Artem
+  * Questions about having to rebuild Kind 2 every time the generator code is modified- will make an Issue for it
+* Ignacio
+  * Nothing major, will talk to Matt Clark if any questions
+* Yuqi
+* Andrew
+  * Still no childcare
 ### Date: 04/17/2020
 **Agenda**
 ### New Business
