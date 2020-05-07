@@ -1,3 +1,44 @@
+### Date: 05/07/2020
+**Agenda**
+### New Business
+* Record or live presentation?
+  * Live
+* What time to present?
+  * Friday June 5th - 1:00 to 1:15 PM
+### What has everyone done this past week?
+* Artem
+  * Converted all PID Lustre generated Rust code to embedded Rust
+    * Code worked as well as PID written in Rust directly
+  * Working on modifying Kind 2 to generate embedded Rust
+    * Some issues with building Kind 2/ Ocaml
+* Ignacio
+  * Met with Matt Clark re:code provided for FLC
+    * How to put into matlab
+    * How to account for saturation of motors
+    * Sounds like getting Rust from Matt Clark is possible and not too hard
+* Yuqi
+  * Busy with reports and stuff from other classes
+  * Final report background
+* Andrew
+  * Worked on property checking PID - still not confident that I'm doing it right
+### What is everyone going to do from here?
+* Artem
+  * Continue working on modifying Kind 2
+* Ignacio
+  * Midterm coming up
+  * Put FLC into Matlab
+  * Meet with Matt Clark to continue figuring out code - Lustre specifically
+* Yuqi
+  * Install Kind 2 and work on that
+* Andrew
+  * Begin total outline of report/slides
+### Any blocks?
+* Artem
+* Ignacio
+  * Time constraint due to Midterm
+* Yuqi
+  * Sharing computer with roommate
+* Andrew
 ### Date: 04/28/2020
 **Agenda**
 ### New Business
