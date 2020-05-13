@@ -1,3 +1,32 @@
+### Date: 05/13/2020
+**Agenda**
+### New Business
+* Artem figured out how to eliminate parts of code that will break generated Rust in embedded
+### What has everyone done this past week?
+* Artem
+  * Figured out how to get rid of parts of generated code that won't work
+  * Put generated Rust on physical hardware
+* Ignacio
+  * Midterms
+* Yuqi
+* Andrew
+  * No progress
+### What is everyone going to do from here?
+* Artem
+  * Continue on making sure generated Rust is working
+  * Clean up code & test
+* Ignacio
+  * Fuzzy logic completed
+  * Work on just balance, not turning
+* Yuqi
+* Andrew
+  * Verify working PID controller
+  * More report
+### Any blocks?
+* Artem
+* Ignacio
+* Yuqi
+* Andrew
 ### Date: 05/07/2020
 **Agenda**
 ### New Business
