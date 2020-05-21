@@ -1,3 +1,37 @@
+### Date: 05/21/2020
+**Agenda**
+### New Business
+* Last technical meeting
+* Artem added an integral factor to the FLC during the meeting which resulted in a much smoother motion in the robot
+### What has everyone done this past week?
+* Artem
+  * Wrote FLC in Lustre
+    * Code compiled to Rust fine
+    * No integral however, might be causing the oscillation
+    * Actual, now working better with integral added
+* Ignacio
+  * Met with Matt Clark
+  * Working on FLC
+    * Oscillates in simulation more than hoping for
+* Yuqi
+  * Report stuff
+    * Mathematical background
+* Andrew
+  * Worked on verification
+### What is everyone going to do from here?
+* Artem
+  * Testing
+* Ignacio
+  * FLC tweaking
+* Yuqi
+  * More report writing
+* Andrew
+  * Report writing
+### Any blocks?
+* Artem
+* Ignacio
+* Yuqi
+* Andrew
 ### Date: 05/13/2020
 **Agenda**
 ### New Business
