@@ -1,3 +1,36 @@
+### Date: 05/28/2020
+**Agenda**
+### New Business
+* When to do final presentation for Galois?
+  * June 11th 1:00 PM
+  * Find out length of presentation & if it will be virtual
+* Rehearse for class presentation in one week
+### What has everyone done this past week?
+* Artem
+  * Testing
+* Ignacio
+  * Final controller stuff
+* Yuqi
+  * Wrote up background for report
+* Andrew
+  * Did some last ditch verification attempts
+    * Problem is system is open ended and possibilities balloon as the count increases
+### What is everyone going to do from here?
+* Artem
+  * Test plan
+    * C PID vs our PID
+    * Other tests that are good to have
+* Ignacio
+  * Start writing up FL stuff for report
+* Yuqi
+  * Background for report
+* Andrew
+  * Will start slides & put link in chat
+### Any blocks?
+* Artem
+* Ignacio
+* Yuqi
+* Andrew
 ### Date: 05/21/2020
 **Agenda**
 ### New Business
