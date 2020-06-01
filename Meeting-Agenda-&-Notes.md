@@ -1,4 +1,20 @@
-### Date: 05/28/2020
+### Date: 05/31/2020
+* Galois presentation notes
+  * Demos?
+    * Switch between controllers
+  * Show code
+    * Kind 2 modifications
+    * Verification attempts
+    * FLC build
+* Google docs
+  * Report done in there then moved to LaTex
+* Practice presentation Wed/Thursday/Early Friday
+* Topics
+  * Artem - Rust/Hardware
+  * Ignacio - FLC
+  * Andrew - Verification
+  * Yuqi - Background & Previous team's robot
+### Date: 05/27/2020
 **Agenda**
 ### New Business
 * When to do final presentation for Galois?
